@@ -1,0 +1,27 @@
+= Select to Search
+
+Redmine の select ボックスにインクリメンタルサーチを追加するプラグインです。
+
+旧 select_to_select2 の後継プラグインです。
+
+== サポート方針
+
+このプラグインは、Redmine 本体と Ruby がセキュリティ保守されている環境を優先してサポートします。
+
+* Redmine 6.1.x: 正式サポート
+* Redmine 6.0.x: 正式サポート
+* Redmine 5.1.x: レガシー互換。対応 Ruby が EOL のため Redmine 6.x への更新を推奨
+* Redmine 5.0.x: サポート対象外
+* Redmine 4.x 以前: サポート対象外
+
+== 検証済みバージョン
+
+* Redmine 6.1.3.stable
+* Redmine 6.0.9.stable
+* Redmine 5.1.13.stable レガシー互換として確認済み
+* Redmine 4.2.11.stable 参考検証済み。EOL 環境のためサポート対象外
+* Redmine 3.4.13.stable 参考検証済み。EOL 環境のためサポート対象外
+
+新規導入では Redmine 6.1.x または 6.0.x を推奨します。
+
+初回公開バージョンは 1.0.0 です。
