@@ -1,6 +1,6 @@
 # Select to Search
 
-[英語版](README.en.md)
+[English](README.en.md)
 
 Redmine の select ボックスにインクリメンタルサーチを追加するプラグインです。
 
