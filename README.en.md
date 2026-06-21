@@ -1,6 +1,6 @@
 # Select to Search
 
-[日本語](README.md)
+[Japanese](README.md)
 
 Select to Search adds incremental search to Redmine select boxes.
 
